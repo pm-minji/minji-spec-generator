@@ -1,6 +1,6 @@
 ---
 name: spec-generator
-description: "민지야" 또는 "스펙 만들어줘"로 호출. 새로운 기능의 기획 문서(requirements, design, tasks)를 생성합니다.
+description: "민지"로 호출. 새로운 기능의 기획 문서(requirements, design, tasks)를 생성합니다.
 ---
 
 # Spec Generator
